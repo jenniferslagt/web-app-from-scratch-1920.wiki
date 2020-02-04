@@ -3,8 +3,6 @@ I found a YouTube tutorial in which you build a weather app with Vanilla JavaScr
 
 ## Requesting data with an API
 
-## Loading data on the html page
-
 
 ### What didn't I use from this tutorial?
 
