@@ -15,14 +15,14 @@ This is the simplest part. I just added some classes:
 >         <div class = "location"></div>
 >         <h1 class = "location-timezone">Time-zone</h1>
 >         <p>icon</p>
-
+> 
 >         <div class = "temperature">
 >             <div class="degree-section"></div>
 >         <h2 class="temperature-degree">34</h2>
 >         <span>F</span>
 >         <div class="temperature-description">It's freaking hot</div>
 >         </div>
-
+> 
 >         <script src = "app.js"></script>
 >     </body>
 
