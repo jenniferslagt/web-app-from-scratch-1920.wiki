@@ -10,7 +10,7 @@ To accomplish this goal, I followed the next steps:
 ### 1. Add the attribute `class` to my HTML elements. 
 This is the simplest part. I just added some classes:
 
-`<body>`
+`<body>` 
         `<h1>The moment of waves</h1>`
         `<div class = "location"></div>`
         `<h1 class = "location-timezone">Time-zone</h1>`
@@ -27,6 +27,10 @@ This is the simplest part. I just added some classes:
 `</body>`
 
 ### 2. Select the DOM elements in the JavaScript file.
+I selected the DOM elements by making a variable in which select the element by using it's class name:
+`let temperatureDescription = document.querySelector(".temperature-description");`
+`let temperatureDegree = document.querySelector(".temperature-degree");`
+`let locationTimezone = document.querySelector(".location-timezone");`
 
 
 ### 3. Load the data in the content of the HTML elements.
