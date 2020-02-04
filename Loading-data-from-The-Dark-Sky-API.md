@@ -10,4 +10,4 @@ I found a YouTube tutorial in which you build a weather app with Vanilla JavaScr
 
 
 ## Sources
-[https://www.youtube.com/watch?v=wPElVpR1rwA](Build A Weather App With Vanilla Javascript Tutorial | Javascript For Beginners)
+* [https://www.youtube.com/watch?v=wPElVpR1rwA](Build A Weather App With Vanilla Javascript Tutorial | Javascript For Beginners)
