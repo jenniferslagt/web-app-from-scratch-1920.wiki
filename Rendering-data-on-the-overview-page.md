@@ -27,13 +27,18 @@ This is the simplest part. I just added some classes:
 `</body>`
 
 ### 2. Select the DOM elements in the JavaScript file.
-I selected the DOM elements by making a variable in which select the element by using it's class name:
+I selected the DOM elements by making a variable in which select the element by using its class name: <br>
 `let temperatureDescription = document.querySelector(".temperature-description");` <br>
 `let temperatureDegree = document.querySelector(".temperature-degree");` <br>
 `let locationTimezone = document.querySelector(".location-timezone");`
 
 ### 3. Load the data in the content of the HTML elements.
+I selected the DOM element by using the name of the variables I made at step 2. Then I added a property called `textContent`. <i>This represents the text content of the node and its descendants</i>. The next step is to make this content similar to the right data. This is what I did:
 
+`// Set DOM Elements from the API`
+        `temperatureDegree.textContent = temperature; `
+        `temperatureDescription.textContent = summary;`
+        `locationTimezone.textContent = data.timezone;`
 
 
 ## Making the code relatable to my concept
@@ -41,3 +46,4 @@ I selected the DOM elements by making a variable in which select the element by 
 
 ## Source
 * [Build A Weather App With Vanilla Javascript Tutorial | Javascript For Beginners](https://www.youtube.com/watch?v=wPElVpR1rwA)
+* [Node.textContent](https://developer.mozilla.org/en-US/docs/Web/API/Node/textContent)
