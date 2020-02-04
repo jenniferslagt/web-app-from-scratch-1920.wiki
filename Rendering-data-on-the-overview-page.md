@@ -33,15 +33,15 @@ I selected the DOM elements by making a variable in which select the element by 
 `let locationTimezone = document.querySelector(".location-timezone");`
 
 ### 3. Load the data in the content of the HTML elements.
-I selected the DOM element by using the name of the variables I made at step 2. Then I added a property called `textContent`. <i>This represents the text content of the node and its descendants</i>. The next step is to make this content similar to the right data. This is what I did:
+I selected the DOM element by using the name of the variables I made at step 2. Then I added a property called `textContent`. <i>This represents the text content of the node and its descendants</i>. The next step is to make this content similar to the right data. This is what I did: <br>
 
-`// Set DOM Elements from the API`
-        `temperatureDegree.textContent = temperature; `
-        `temperatureDescription.textContent = summary;`
-        `locationTimezone.textContent = data.timezone;`
-
+`// Set DOM Elements from the API` <br>
+        `temperatureDegree.textContent = temperature; ` <br>
+        `temperatureDescription.textContent = summary;` <br> 
+        `locationTimezone.textContent = data.timezone;` <br>
 
 ## Making the code relatable to my concept
+The code above is still the code from the tutorial. On the page "Concept" I explain which variables I would like to use. So I've changed code to load the right variables on my page.
 
 
 ## Source
