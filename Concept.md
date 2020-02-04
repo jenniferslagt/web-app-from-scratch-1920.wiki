@@ -1,6 +1,6 @@
 For this appointment we have to make a single page in which we use an API. I used the Dark Sky API. It's allows me to take a look at the weather anywhere on the globe. This can be the current weather or the weather in the past. 
 
-This summer I am going to Asturias (North-Spain) to teach how to surf. For surfing, it's important to have good waves (and good weather). Waves are largely produced by wind. So I'll like to make an application in which surfers can check the if it's good moment to surf. This means that I'll focus on the <b>current</b> weather. 
+This summer I am going to Asturias (North-Spain) to teach how to surf. For surfing, it's important to have good waves (and good weather). Waves are largely produced by wind. So I would like to make an application in which surfers can check if it's good moment to surf. This means that I'll focus on the <b>current</b> weather. 
 
 I'll request the next data to make this possible:
 * Windspeed
