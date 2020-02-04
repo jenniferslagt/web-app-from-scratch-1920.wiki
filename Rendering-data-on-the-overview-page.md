@@ -28,10 +28,9 @@ This is the simplest part. I just added some classes:
 
 ### 2. Select the DOM elements in the JavaScript file.
 I selected the DOM elements by making a variable in which select the element by using it's class name:
-`let temperatureDescription = document.querySelector(".temperature-description");`
-`let temperatureDegree = document.querySelector(".temperature-degree");`
+`let temperatureDescription = document.querySelector(".temperature-description");` <br>
+`let temperatureDegree = document.querySelector(".temperature-degree");` <br>
 `let locationTimezone = document.querySelector(".location-timezone");`
-
 
 ### 3. Load the data in the content of the HTML elements.
 
