@@ -41,7 +41,11 @@ I selected the DOM element by using the name of the variables I made at step 2. 
         `locationTimezone.textContent = data.timezone;` <br>
 
 ## Making the code relatable to my concept
-The code above is still the code from the tutorial. On the page "Concept" I explain which variables I would like to use. So I've changed code to load the right variables on my page.
+The code above is still the code from the tutorial. On the page "Concept" I explain which variables I would like to use. So I've changed code to load the right variables on my page:
+- The name of the classes are different now.
+- I added some DOM elements (and some variables).
+- I selected more data (to get all the important variables of my concept).
+- I linked more DOM elements to the right data, so the content will be up te date.
 
 
 ## Source
