@@ -1,1 +1,0 @@
-## Making a flickering Pop's logo
