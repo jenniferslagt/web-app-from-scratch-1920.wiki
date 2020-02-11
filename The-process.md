@@ -5,6 +5,9 @@ Today I have chosen that I am going to use The Dark Sky API. This seems to be an
 Today I decided what kind of concept I am going to make. I also decided which variables are relatable for my concept. I created a page named "Concept" in which I explain about this. I also created the pages "Loading data from The Dark Sky API" and "Rendering data on the overview page" in which I complain about the YouTube tutorial. 
 At last, I added some style to my page.
 
+## Friday 7/2
+Friday is all about feedback, fixing issues and working on your application. I've got some feedback and made my repository up to date.
+
 ## Monday 10/2
 I started with making an actor diagram and an interactive diagram. An Actor diagram is focused on (code)objects that can be seen as the actors of your code. Every actor handles a function. So your diagram is made of modules (like location) and the corresponding functions (like navigator.geolocation()).
 An interactive diagram is about the user flow between the components on your application. What kind of actions happen in your app? And in what order? 
