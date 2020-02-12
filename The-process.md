@@ -13,7 +13,8 @@ I started with making an actor diagram and an interactive diagram. An Actor diag
 An interactive diagram is about the user flow between the components on your application. What kind of actions happen in your app? And in what order? 
 I had some struggles with making the actor diagram, because my app is still not done and I didn't know exactly what to do. The interactive diagram was actually easier.
 
-In the end of the day I started adding some routes (within my page). I used sections to make some components. It was a goal to load data in the sections, but unfortunately that didn't work out.
+In the end of the day I started adding some routes (within my page). I used sections to make some components. It was a goal to load data in the sections, but unfortunately that didn't work out. Besides, I only used HTML and CSS. 
 
 ## Tuesday 11/2
-Today we started with giving some peerfeedback on the diagrams. 
+Today we started with giving some peerfeedback on the diagrams. After improving my diagrams, I worked on my routes. It works with JavaScript now! :)
+After all, I've got a lot of extra explanations today about different topics (routes, templates, modules and using images in your app).
