@@ -9,6 +9,10 @@ I'll request the next data to make this possible:
 
 I am going to buy a surfshirt to protect myself against the sun. So if there is time enough, I would like to add something about the risk on sunburning for the surfers. I think surfers should be warned about this. In this case, I will add the variabele "UV-index".
 
+## How does my application work?
+![Schermafbeelding 2020-02-13 om 09 31 16](https://user-images.githubusercontent.com/45489420/74415442-a9658700-4e43-11ea-8181-8006316142e0.png)
+![Schermafbeelding 2020-02-13 om 09 31 24](https://user-images.githubusercontent.com/45489420/74415444-a9fe1d80-4e43-11ea-8282-283827853697.png)
+
 ## Sources
 * [The Dark Sky API](https://darksky.net/dev/docs#overview)
 * [The role of wind in the creation of waves](https://surfawhile.com/en/the-role-of-wind-in-the-creation-of-waves/)
