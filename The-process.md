@@ -18,3 +18,9 @@ In the end of the day I started adding some routes (within my page). I used sect
 ## Tuesday 11/2
 Today we started with giving some peerfeedback on the diagrams. After improving my diagrams, I worked on my routes. It works with JavaScript now! :)
 After all, I've got a lot of extra explanations today about different topics (routes, templates, modules and using images in your app).
+
+## Monday 24/2
+Today we had an presentation from Justus Sturkenboom. He talked about functional programming. What is it? How does this works? Topics like functions, filter, reduce and map where very important.
+
+## Tuesday 25/2
+
