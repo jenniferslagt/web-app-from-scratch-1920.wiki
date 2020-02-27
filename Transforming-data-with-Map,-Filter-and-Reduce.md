@@ -47,8 +47,8 @@ const total = selectTemperatureNumbers.reduce(function(accumulator, element){
 ```
 
 ## Sources
-[Map/Filter/Reduce Crash Course](https://dev.to/chrisachard/map-filter-reduce-crash-course-5gan)
-[JavaScript Map, Reduce, and Filter - JS Array Functions Explained with Code Examples](https://www.freecodecamp.org/news/javascript-map-reduce-and-filter-explained-with-examples/)
+* [Map/Filter/Reduce Crash Course](https://dev.to/chrisachard/map-filter-reduce-crash-course-5gan) <br>
+* [JavaScript Map, Reduce, and Filter - JS Array Functions Explained with Code Examples](https://www.freecodecamp.org/news/javascript-map-reduce-and-filter-explained-with-examples/)
 
 
 
