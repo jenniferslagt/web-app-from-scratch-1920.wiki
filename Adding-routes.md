@@ -11,6 +11,7 @@ To make this work, I added some buttons and sections to my index.html:
   <li><a href="#sun">Check the chance on sunburning</a></li>
 </ul>
 ```
+Notice that there's a attribute `href` with a value `#waves` or `#sun`.
 
 ```
 <section class="sectionWaves" data-route="choose-waves">
@@ -19,9 +20,9 @@ To make this work, I added some buttons and sections to my index.html:
             <p>miles per hour</p>
             <h3><u>Direction of the wind</u></h3>
             <div class = "windbearing"></div>
-        </section>
+</section>
 
-        <section class="sectionSun" data-route="choose-sunburning">
+<section class="sectionSun" data-route="choose-sunburning">
             <h3><u>Chance on sunburning</u></h3>
             <p>UV index:</p>
             <div class = "uv-index"> </div>
@@ -35,9 +36,13 @@ To make this work, I added some buttons and sections to my index.html:
             <h3><u>The current weather</u></h3>
             <div class="temperature-description">Summary of the weather</div>
             </div>
-        </section>
+</section>
 ```
 
+Notice that there are two sections with the attribute `data-route`.
+
+
 ## Sources
+* The great extra lesson from my teacher Joost!
 * The github I used: <br>
 [jgallen23/routie: a tiny javascript hash router](https://github.com/jgallen23/routie)
