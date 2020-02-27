@@ -70,6 +70,7 @@ export function updateUI(route) {
 }
 ```
 
+By the way, notice that this part is written in a module to keep my code organized.
 
 ## Sources
 * The great extra lesson from my teacher Joost!
