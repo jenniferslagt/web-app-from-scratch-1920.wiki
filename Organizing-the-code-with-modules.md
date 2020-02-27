@@ -20,3 +20,30 @@ import {getData} from './modules/api.js'
 
 
 ### How did I used modules?
+I splitted my code based on the actor diagram. So I have four modules:
+1. `api.js`
+2. `location.js`
+3. `render.js`
+4. `router.js`
+
+Because I export functions (or variables), I can import these in my main file where the functions actually coming together:
+```
+import {allSections, myRouter, updateUI} from './modules/router.js'
+import {location} from './modules/location.js'
+import {getData} from './modules/api.js'
+import {renderData} from './modules/render.js' 
+
+async function app(){
+    document.getElementById("loading").style.display = "block";
+    const data = await getData(await location())
+    renderData(data);
+}
+app()
+```
+
+The functions and variables from the `router.js` are running when a user clicks on the button. 
+
+
+## Sources
+* The great extra lesson from my teacher Joost
+* [Modules, introduction](https://javascript.info/modules-intro)
